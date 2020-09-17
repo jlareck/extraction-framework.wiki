@@ -59,6 +59,17 @@ Here `val page = document.wikiDataDocument.deserializePropertyDocument(document.
 
 In this line `for ((lang, value) <- page.getAliases)` you can see that from our deserialized page we can get aliases.
  
+To save the triple you need to create a quad object where the 2nd parameter will be the dataset where you want to save the triple, the 3rd will be the subject, the 4th - predicate, and the 5th - value.
+Let's see an example:
+   `quads += new Quad(dbpedia_lang, DBpediaDatasets.WikidataProperty, subjectUri, aliasProperty, alias, document.wikiPage.sourceIri, context.ontology.datatypes("rdf:langString"))`
+
+Here we have:
+```
+dataset - DBpediaDatasets.WikidataProperty, 
+subject - subjectUri, 
+predicate - aliasProperty,
+object - alias
+```
 
 
 
