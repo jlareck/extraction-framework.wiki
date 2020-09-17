@@ -16,8 +16,9 @@ class JsonNode  (
   def toWikiText: String = ""
 }
 ```
-The WikiPage class represents the Wikipedia/Wikidata/Wikmedia Commons page. It contains many different information in its fields: id, title, redirect, revision, timestamp, contributorID, contributorName, source, format. In extractors you usually will use *source* variable to get the whole wikitext from the page. In wikidata
+The *WikiPage class* represents the Wikipedia/Wikidata/Wikmedia Commons page. It consist of many fields that contains many different variables: `id, title, redirect, revision, timestamp, contributorID, contributorName, source, format`. Wikitext of the page from which you want to extract the data you can find in *source* field. 
 
+So, 
 All the extractors must implement the *extract* method.
 
 
